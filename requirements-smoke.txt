@@ -11,7 +11,7 @@ ipython>=8.0
 
 # Teaching stack (match README notebook dependencies / lamd installcode)
 GPy>=1.15
-git+https://github.com/SheffieldML/PyDeepGP.git#egg=DGP
+git+https://github.com/SheffieldML/PyDeepGP.git
 git+https://github.com/lawrennd/mlai.git#egg=mlai
 git+https://github.com/lawrennd/ods.git#egg=pods
 git+https://github.com/lawrennd/notutils.git#egg=notutils
